@@ -38,7 +38,7 @@
 	},
 	"homepage": "https://github.com/brainstormforce/zipwp-images#readme",
 	"devDependencies": {
-		"@wordpress/scripts": "^27.9.0",
+		"@wordpress/scripts": "^37.3.0",
 		"autoprefixer": "^10.4.19",
 		"grunt": "^1.4.1",
 		"grunt-bumpup": "^0.6.3",
